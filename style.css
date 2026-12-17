@@ -1,0 +1,15 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #14110f; color: #e8e2d9; font-family: system-ui, "Yu Gothic UI", "Hiragino Sans", sans-serif; line-height: 1.85; }
+main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 1.6rem; font-weight: 600; margin: 0 0 .25rem; }
+h2 { font-size: 1.15rem; font-weight: 600; margin: 2.4rem 0 .6rem; padding-bottom: .3rem; border-bottom: 1px solid #3a322c; }
+p, li { font-size: 1rem; }
+ul { padding-left: 1.3rem; }
+a { color: #d9a0ae; }
+.meta { color: #a89d92; font-size: .9rem; }
+nav { margin: 0 0 2rem; font-size: .95rem; }
+nav a { margin-right: 1.2rem; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { border: 1px solid #3a322c; padding: .45rem .6rem; text-align: left; vertical-align: top; }
+th { background: #1e1916; font-weight: 600; }
+footer { margin-top: 3rem; color: #a89d92; font-size: .85rem; }

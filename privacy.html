@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー｜知識の余白 分析</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>プライバシーポリシー</h1>
+<p class="meta">知識の余白 分析（以下「このアプリ」）／制定 2026-12-18</p>
+<nav><a href="index.html">アプリの説明</a><a href="terms.html">利用規約</a></nav>
+
+<p>このアプリは YouTube チャンネル「知識の余白」の運営者（以下「運営者」）が、自分のチャンネルの数字を見るために使うデスクトップのプログラムです。利用者は運営者本人だけです。運営者はこのアプリを使う前にこのポリシーに同意しています。</p>
+
+<h2>1. YouTube API Services の利用</h2>
+<p>このアプリは YouTube API Services（YouTube Data API v3、YouTube Analytics API、YouTube Reporting API）を使います。Google による情報の扱いは <a href="http://www.google.com/policies/privacy">Google プライバシーポリシー</a>（http://www.google.com/policies/privacy）をご覧ください。</p>
+
+<h2>2. 読み取る情報</h2>
+<p>運営者が Google のアカウントで同意したあと、次の 2 つの読み取り専用の権限で、運営者のチャンネルの情報だけを読み取ります。</p>
+<ul>
+<li>https://www.googleapis.com/auth/youtube.readonly</li>
+<li>https://www.googleapis.com/auth/yt-analytics.readonly</li>
+</ul>
+<table>
+<tr><th>種類</th><th>内容</th></tr>
+<tr><td>チャンネル</td><td>チャンネル ID、チャンネル名、登録者数・総再生回数・動画数</td></tr>
+<tr><td>動画</td><td>動画 ID、タイトル、公開日時、長さ、公開の状態、YouTube が返す動画の種類、サムネイルの URL</td></tr>
+<tr><td>統計（日ごと・動画ごと）</td><td>再生回数、総再生時間、平均視聴時間と割合、登録者の増減、高評価・共有・コメントの数、視聴維持率、流入経路、サムネイルのインプレッション数とクリック率（流入経路・端末の種類・OS ごとの内訳を含む）</td></tr>
+</table>
+<p>統計は YouTube が集計した数字で、視聴者一人ひとりを特定できる情報は読み取りません。収益のデータ、コメントの本文、視聴者の名前やアカウントも読み取りません。動画の投稿・変更・削除はできません。</p>
+
+<h2>3. 情報の使い方</h2>
+<p>読み取った情報は、運営者がチャンネルの状態を知り、動画の企画・タイトル・サムネイルを改善するためだけに使います。表示する値は YouTube API の値と、その合計・平均・割合・差だけです。広告の配信、販売、ほかのデータとの照合には使いません。</p>
+
+<h2>4. 保存する場所と期間</h2>
+<ul>
+<li>情報は運営者の Windows の PC の中のデータベース（SQLite）に保存します。サーバーやクラウドのデータベースは使いません</li>
+<li>Google の認証のトークンとクライアントの情報は、Windows の DPAPI で暗号化して保存します。画面とログには出しません</li>
+<li>統計は分析に必要な間だけ保存します。毎日の実行で、認証がまだ有効かを確かめます</li>
+<li>タイトルなどの動画の情報は毎日取り直して上書きし、古いタイトルの記録は 30 日で消します</li>
+<li>YouTube から削除された動画は、その統計と情報を手元から消します</li>
+<li>バックアップは 7 日ごとに作り、新しい 4 つだけを残します</li>
+</ul>
+
+<h2>5. 共有する先</h2>
+<p>情報を外部の人に販売・提供することはありません。運営者の作業のために、次のサービスで扱います。どれも運営者本人が使うことを決めたものです。</p>
+<ul>
+<li>GitHub（GitHub, Inc.）：統計をまとめたレポートを、運営者だけが見られる非公開のリポジトリに保存します。データベースそのもの、認証の情報、個人情報は保存しません</li>
+<li>ChatGPT（OpenAI）：運営者が企画を立てるために、上の非公開のリポジトリのレポートを読み取り専用で読ませます</li>
+<li>Claude Code（Anthropic）：運営者の PC の上で、統計の分析とレポートの作成に使います。その際、分析に使う統計が Anthropic に送られます</li>
+</ul>
+<p>それぞれのサービスでの情報の扱いは各社のプライバシーポリシーに従います。</p>
+
+<h2>6. クッキーなど</h2>
+<p>このアプリはデスクトップのプログラムで、クッキーや同じような仕組みで情報を集めることはありません。広告も表示しません。このアプリの説明のページ（GitHub Pages）はクッキーを使いませんが、GitHub がセキュリティのために閲覧者の IP アドレスを記録します。</p>
+
+<h2>7. 削除とアクセスの取り消し</h2>
+<ul>
+<li>運営者はこのアプリのコマンド（revoke）で Google のトークンを無効にし、手元と非公開のリポジトリにある YouTube API の情報をすぐに消せます</li>
+<li>このアプリの通常の削除の手順とは別に、<a href="https://security.google.com/settings/security/permissions">Google のセキュリティ設定のページ</a>（https://security.google.com/settings/security/permissions）から、このアプリのアクセスをいつでも取り消せます</li>
+<li>Google のセキュリティ設定のページで取り消した場合は、次の毎日の実行で認証を確かめられなくなります。その状態が 25 日続くと、YouTube API の情報（データベース、バックアップ、ログ、レポート、非公開のリポジトリの該当するファイルと履歴）を自動で消します。すぐに消したいときは、上の revoke のコマンドを実行します</li>
+</ul>
+
+<h2>8. 問い合わせ</h2>
+<p>このアプリのプライバシーの扱いについての質問や苦情は、<a href="https://github.com/ta2no/yohaku-app/issues">このページのリポジトリの Issues</a> で受け付けています。</p>
+
+<h2>9. 変更</h2>
+<p>このポリシーを変えるときは、このページを更新し、制定日の横に改定日を書きます。</p>
+
+<footer><a href="index.html">知識の余白 分析</a></footer>
+</main>
+</body>
+</html>
